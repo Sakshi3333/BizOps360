@@ -1,0 +1,15 @@
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\bin\x64\Debug\net9.0\BizOps360.Application.deps.json
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\bin\x64\Debug\net9.0\BizOps360.Application.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\bin\x64\Debug\net9.0\BizOps360.Application.pdb
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\bin\x64\Debug\net9.0\BizOps360.Domain.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\bin\x64\Debug\net9.0\BizOps360.Domain.pdb
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\obj\x64\Debug\net9.0\BizOps360.Application.csproj.AssemblyReference.cache
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\obj\x64\Debug\net9.0\BizOps360.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\obj\x64\Debug\net9.0\BizOps360.Application.AssemblyInfoInputs.cache
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\obj\x64\Debug\net9.0\BizOps360.Application.AssemblyInfo.cs
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\obj\x64\Debug\net9.0\BizOps360.Application.csproj.CoreCompileInputs.cache
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\obj\x64\Debug\net9.0\BizOps36.563201F6.Up2Date
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\obj\x64\Debug\net9.0\BizOps360.Application.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\obj\x64\Debug\net9.0\refint\BizOps360.Application.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\obj\x64\Debug\net9.0\BizOps360.Application.pdb
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Application\obj\x64\Debug\net9.0\ref\BizOps360.Application.dll

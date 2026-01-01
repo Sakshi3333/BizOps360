@@ -1,0 +1,17 @@
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\bin\x64\Debug\net9.0\BizOps360.Infrastructure.deps.json
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\bin\x64\Debug\net9.0\BizOps360.Infrastructure.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\bin\x64\Debug\net9.0\BizOps360.Infrastructure.pdb
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\bin\x64\Debug\net9.0\BizOps360.Application.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\bin\x64\Debug\net9.0\BizOps360.Domain.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\bin\x64\Debug\net9.0\BizOps360.Application.pdb
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\bin\x64\Debug\net9.0\BizOps360.Domain.pdb
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\obj\x64\Debug\net9.0\BizOps360.Infrastructure.csproj.AssemblyReference.cache
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\obj\x64\Debug\net9.0\BizOps360.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\obj\x64\Debug\net9.0\BizOps360.Infrastructure.AssemblyInfoInputs.cache
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\obj\x64\Debug\net9.0\BizOps360.Infrastructure.AssemblyInfo.cs
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\obj\x64\Debug\net9.0\BizOps360.Infrastructure.csproj.CoreCompileInputs.cache
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\obj\x64\Debug\net9.0\BizOps36.AFD11947.Up2Date
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\obj\x64\Debug\net9.0\BizOps360.Infrastructure.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\obj\x64\Debug\net9.0\refint\BizOps360.Infrastructure.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\obj\x64\Debug\net9.0\BizOps360.Infrastructure.pdb
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Infrastructure\obj\x64\Debug\net9.0\ref\BizOps360.Infrastructure.dll

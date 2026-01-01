@@ -1,0 +1,11 @@
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\bin\x64\Debug\net9.0\BizOps360.Domain.deps.json
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\bin\x64\Debug\net9.0\BizOps360.Domain.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\bin\x64\Debug\net9.0\BizOps360.Domain.pdb
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\obj\x64\Debug\net9.0\BizOps360.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\obj\x64\Debug\net9.0\BizOps360.Domain.AssemblyInfoInputs.cache
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\obj\x64\Debug\net9.0\BizOps360.Domain.AssemblyInfo.cs
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\obj\x64\Debug\net9.0\BizOps360.Domain.csproj.CoreCompileInputs.cache
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\obj\x64\Debug\net9.0\BizOps360.Domain.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\obj\x64\Debug\net9.0\refint\BizOps360.Domain.dll
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\obj\x64\Debug\net9.0\BizOps360.Domain.pdb
+E:\SAKSHI\PROJECT\BizOps360\BizOps360.Domain\obj\x64\Debug\net9.0\ref\BizOps360.Domain.dll

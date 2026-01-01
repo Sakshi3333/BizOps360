@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "BizOps360.Infrastructure/1.0.0": {
+        "dependencies": {
+          "BizOps360.Application": "1.0.0",
+          "BizOps360.Domain": "1.0.0"
+        },
+        "runtime": {
+          "BizOps360.Infrastructure.dll": {}
+        }
+      },
+      "BizOps360.Application/1.0.0": {
+        "dependencies": {
+          "BizOps360.Domain": "1.0.0"
+        },
+        "runtime": {
+          "BizOps360.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BizOps360.Domain/1.0.0": {
+        "runtime": {
+          "BizOps360.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BizOps360.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BizOps360.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BizOps360.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
